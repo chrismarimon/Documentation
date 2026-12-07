@@ -20,6 +20,7 @@ Open `index.html` in a browser. The site uses plain HTML, CSS, and JavaScript; i
 - Search and filter the fictional authorization queue.
 - Choose a fictional plan and medication to reveal a sample checklist.
 - Add fictional cases and tasks; task completion updates in the browser session.
+- Follow the guided first visit tutorial; reopen it anytime with the `?` button in the top bar.
 - Resize the page for mobile and tablet layouts.
 
 ## Scope and safety
