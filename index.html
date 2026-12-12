@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f5f7fb" />
   <meta name="description" content="A demo workspace for organizing clinic prior authorizations and follow-up tasks." />
-  <title>CareLoop — Clinic admin workspace</title>
+  <title>CareLoop — Who gets the time back?</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -14,13 +14,13 @@
 <body>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#overview" aria-label="CareLoop home">
+      <a class="brand" href="#story" aria-label="CareLoop home">
         <span class="brand-mark"><span></span><span></span><span></span></span>
         <span>careloop</span>
       </a>
       <div class="workspace-label">WORKSPACE</div>
       <nav class="primary-nav" aria-label="Main navigation">
-        <button class="nav-item active" data-view="overview"><span class="nav-icon">▦</span> Overview</button>
+        <button class="nav-item active" data-view="story"><span class="nav-icon">◉</span> The simulation</button><button class="nav-item" data-view="overview"><span class="nav-icon">▦</span> Overview</button>
         <button class="nav-item" data-view="authorizations"><span class="nav-icon">▤</span> Authorizations <span class="nav-count">4</span></button>
         <button class="nav-item" data-view="requirements"><span class="nav-icon">⌕</span> Requirements library</button>
         <button class="nav-item" data-view="followups"><span class="nav-icon">◷</span> Follow-up tasks <span class="nav-count soft">3</span></button>
@@ -35,22 +35,22 @@
       <div class="profile-row">
         <div class="avatar">JM</div>
         <div class="profile-text"><strong>Jordan Miller</strong><span>Clinic coordinator</span></div>
-        <button class="dots" aria-label="Profile options">•••</button>
+        
       </div>
     </aside>
 
     <main class="main-area">
       <header class="topbar">
         <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
-        <div class="breadcrumb"><span>CareLoop</span><b>/</b><strong id="breadcrumbCurrent">Overview</strong></div>
+        <div class="breadcrumb"><span>CareLoop</span><b>/</b><strong id="breadcrumbCurrent">The simulation</strong></div>
         <div class="top-actions">
           <span class="demo-pill"><i></i> DEMO MODE</span>
-          <button class="icon-button" id="helpButton" aria-label="Start the site tutorial" title="Start the site tutorial">?</button>
+          <button class="icon-button" id="helpButton" style="width:auto;padding:0 10px;color:#136d66" aria-label="Start the site tutorial" title="Start the site tutorial">? Tour</button>
           <div class="top-avatar">JM</div>
         </div>
       </header>
 
-      <section class="view active-view" id="view-overview">
+      <section class="view active-view" id="view-story"></section><section class="view" id="view-overview">
         <div class="page-heading">
           <div><p class="eyebrow">MONDAY, DECEMBER 7, 2026 <span class="live-dot"></span></p><h1>Good morning, Jordan</h1><p class="subhead">Here’s what needs your attention today.</p></div>
           <button class="button button-primary" id="newRequestBtn"><span>＋</span> New authorization</button>
@@ -83,7 +83,7 @@
 
         <div class="lower-grid">
           <section class="panel activity-panel">
-            <div class="panel-heading"><div><h2>Recent activity</h2><p>Updates across your workspace</p></div><button class="more-button" aria-label="More activity">•••</button></div>
+            <div class="panel-heading"><div><h2>Recent activity</h2><p>Updates across your workspace</p></div></div>
             <div class="activity-list" id="activityList"></div>
           </section>
           <section class="panel workflow-panel">
@@ -116,7 +116,7 @@
       <section class="view" id="view-followups">
         <div class="page-heading"><div><p class="eyebrow">TASKS</p><h1>Follow-up tasks</h1><p class="subhead">Keep the next step visible for each sample request.</p></div><button class="button button-primary" id="addTaskBtn"><span>＋</span> Add task</button></div>
         <section class="panel tasks-panel"><div class="task-tabs"><button class="task-tab selected" data-task-filter="open">Open <span id="openTaskCount">3</span></button><button class="task-tab" data-task-filter="done">Completed <span id="doneTaskCount">1</span></button></div><div class="task-list" id="taskList"></div></section>
-        <footer class="page-footer">Tasks are saved only in this browser for the demo. No patient details are needed.</footer>
+        <footer class="page-footer">Tasks reset when you refresh. No patient details are needed.</footer>
       </section>
     </main>
   </div>
